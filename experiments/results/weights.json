@@ -1,0 +1,71 @@
+{
+ "entropy_weights": {
+  "accuracy": 0.028,
+  "f1": 0.152,
+  "auc": 0.05,
+  "throughput": 0.509,
+  "latency": 0.003,
+  "gas": 0.169,
+  "storage": 0.09
+ },
+ "hospital (efficiency-led)": {
+  "ahp": {
+   "accuracy": 0.073,
+   "f1": 0.073,
+   "auc": 0.073,
+   "throughput": 0.195,
+   "latency": 0.195,
+   "gas": 0.22,
+   "storage": 0.171
+  },
+  "combined": {
+   "accuracy": 0.012,
+   "f1": 0.066,
+   "auc": 0.022,
+   "throughput": 0.587,
+   "latency": 0.004,
+   "gas": 0.219,
+   "storage": 0.091
+  }
+ },
+ "researcher (utility-led)": {
+  "ahp": {
+   "accuracy": 0.25,
+   "f1": 0.222,
+   "auc": 0.25,
+   "throughput": 0.083,
+   "latency": 0.083,
+   "gas": 0.056,
+   "storage": 0.056
+  },
+  "combined": {
+   "accuracy": 0.063,
+   "f1": 0.306,
+   "auc": 0.113,
+   "throughput": 0.385,
+   "latency": 0.003,
+   "gas": 0.085,
+   "storage": 0.045
+  }
+ },
+ "balanced (all equal)": {
+  "ahp": {
+   "accuracy": 0.143,
+   "f1": 0.143,
+   "auc": 0.143,
+   "throughput": 0.143,
+   "latency": 0.143,
+   "gas": 0.143,
+   "storage": 0.143
+  },
+  "combined": {
+   "accuracy": 0.028,
+   "f1": 0.152,
+   "auc": 0.05,
+   "throughput": 0.509,
+   "latency": 0.003,
+   "gas": 0.169,
+   "storage": 0.09
+  }
+ }
+}

@@ -1,0 +1,8 @@
+,hospital (efficiency-led),hospital (efficiency-led),hospital (efficiency-led),researcher (utility-led),researcher (utility-led),researcher (utility-led),balanced (all equal),balanced (all equal),balanced (all equal)
+,AHP only,entropy only,AHP x entropy,AHP only,entropy only,AHP x entropy,AHP only,entropy only,AHP x entropy
+encryption_only,3,3,3,3,3,3,3,3,3
+k_anonymity_k5,2,2,2,2,2,2,2,2,2
+dp_eps0.5,5,4,4,5,4,4,5,4,4
+dp_eps1,4,5,5,4,5,5,4,5,5
+dp_eps5,6,6,6,6,6,6,6,6,6
+federated,1,1,1,1,1,1,1,1,1

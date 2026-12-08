@@ -1,0 +1,5 @@
+dataset,partition,weight_cosine,pred_agreement,accuracy_fed,f1_fed,auc_fed,accuracy_central,f1_central,auc_central
+heart,iid,0.977,0.987,0.845,0.824,0.909,0.843,0.822,0.909
+heart,label_skew,0.977,0.987,0.845,0.824,0.909,0.843,0.822,0.909
+pima,iid,0.99,0.972,0.765,0.628,0.836,0.765,0.621,0.836
+pima,label_skew,0.989,0.973,0.766,0.627,0.836,0.765,0.621,0.836
