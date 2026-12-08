@@ -1,0 +1,32 @@
+PROTOTYPE DEMO (local, in-process EVM; synthetic data)
+
+Contract deployed at 0xF2E2...395b
+Roles set: patient 0x2B5A...D6cF | hospital 0x6813...BA69 | researcher 0x1efF...A718
+
+1. Hospital registers record #1. On-chain: hash 2fc63ff877603811... Off-chain: encrypted blob.
+   Blob contains plaintext diagnosis code? False
+
+2. Researcher requests access with NO consent:
+   released data: None
+
+3. Patient grants consent; researcher requests again (encryption only):
+   released data: {'patient_id': 'P-001', 'age': 54, 'zip': '226001', 'diagnosis_code': 'I10', 'systolic_bp': 148}
+
+4. Privacy-configuration hooks (illustrative, synthetic toy rows, no measurements):
+   k-anonymity hook (age band + ZIP prefix; rows in groups under k=2 dropped):
+     {'patient_id': 'P-001', 'age': '50-59', 'zip': '226**', 'diagnosis_code': 'I10', 'systolic_bp': 148}
+     {'patient_id': 'P-001', 'age': '50-59', 'zip': '226**', 'diagnosis_code': 'I10', 'systolic_bp': 148}
+     {'patient_id': 'P-001', 'age': '50-59', 'zip': '226**', 'diagnosis_code': 'I10', 'systolic_bp': 148}
+   Laplace noise hook (eps=1) on systolic_bp: 147.57
+
+5. Patient revokes consent; researcher requests again:
+   released data: None
+
+6. Account with no role requests access:
+   released data: None
+
+7. On-chain audit log (every request, granted or denied):
+   #1 record 1 by 0x1efF...A718 -> DENIED
+   #2 record 1 by 0x1efF...A718 -> GRANTED
+   #3 record 1 by 0x1efF...A718 -> DENIED
+   #4 record 1 by 0xe1AB...b276 -> DENIED
