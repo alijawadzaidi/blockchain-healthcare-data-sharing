@@ -1,0 +1,8 @@
+web3
+eth-tester[py-evm]
+py-solc-x
+cryptography
+scikit-learn
+pandas
+numpy
+python-docx
